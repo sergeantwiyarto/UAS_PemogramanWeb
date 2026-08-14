@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- ================= META & HEAD ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literasi Digital.id - Wujudkan Generasi Cerdas dan Aman Digital</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#1B0DAA] text-white font-sans">
+
+    <!-- ================= NAVBAR (SATU KALI, DIPAKAI DI SEMUA HALAMAN) ================= -->
+    <header class="reveal">
+        <nav class="flex items-center justify-between px-6 md:px-10 py-5 max-w-7xl mx-auto">
+            <!-- Logo -->
+            <a href="#beranda" class="flex items-center gap-2 text-xl md:text-2xl font-bold">
+                <span class="text-orange-400"><img src="assets/plane.png" alt="" class="h-12"></span>
+                Literasi Digital.id
+            </a>
+
+            <!-- Menu Navigasi -->
+            <ul class="hidden md:flex items-center gap-2 font-semibold">
+                <li>
+                    <a href="index.html" class="block px-4 py-2 rounded-full bg-white text-[#1B0DAA]">Beranda</a>
+                </li>
+                <li>
+                    <a href="modul.html" class="block px-4 py-2 rounded-full hover:bg-white hover:text-[#1B0DAA]">Modul</a>
+                </li>
+                <li>
+                    <a href="about.html" class="block px-4 py-2 rounded-full hover:bg-white hover:text-[#1B0DAA]">About us</a>
+                </li>
+                <li>
+                    <a href="faq.html" class="block px-4 py-2 rounded-full hover:bg-white hover:text-[#1B0DAA]">FaQ</a>
+                </li>
+            </ul>
+
+            <!-- Icon Placeholder (kanan atas) -->
+            <div class="w-14 h-14 rounded-full bg-slate-700 flex items-center justify-center shrink-0">
+                <span class="text-xs text-slate-300 "><img class="rounded-full" src="assets/logo.webp" alt=""></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ======================================================= -->
+        <!-- ================= HALAMAN BERANDA ==================== -->
+        <!-- ======================================================= -->
+        <section id="beranda" class="max-w-7xl mx-auto px-6 md:px-10 py-10 md:py-20">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+
+                <!-- Hero Text -->
+                <div class="reveal-left">
+                    <h1 class="text-4xl md:text-6xl font-extrabold uppercase leading-tight mb-6">
+                        Wujudkan Generasi <br>
+                        Cerdas dan Aman <br>
+                        Digital
+                    </h1>
+                    <p class="text-slate-200 text-base md:text-lg max-w-md">
+                        Memahami literasi digital sebagai keterampilan <strong>esensial</strong> di era teknologi informasi.
+                        <em>Mari mulai perjalanan digitalmu bersama kami.</em>
+                    </p>
+
+                </div>
+
+                <!-- Hero Illustration Placeholder -->
+                <div class="flex justify-center scale-x-[-1] reveal-right">
+                    
+                    <img src="assets/beranda/beranda-1.png"
+                         alt="Ilustrasi orang menggunakan laptop"
+                         class="rounded-2xl w-full max-w-md">
+                </div>
+            </div>
+        </section>
+        <!-- ================= END HALAMAN BERANDA ================= -->
+
+    </main>
+
+    <!-- ================= FOOTER (SATU KALI, DIPAKAI DI SEMUA HALAMAN) ================= -->
+    <footer class="border-t border-white/20 mt-10 reveal">
+        <div class="max-w-7xl mx-auto px-6 md:px-10 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-300">
+            <p>&copy; 2026 <strong>Literasi Digital.id</strong>. Seluruh hak cipta dilindungi.</p>
+            <ul class="flex gap-6">
+                <li><a href="#beranda" class="hover:text-white">Beranda</a></li>
+                <li><a href="#modul" class="hover:text-white">Modul</a></li>
+                <li><a href="#about" class="hover:text-white">About us</a></li>
+                <li><a href="#faq" class="hover:text-white">FaQ</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
